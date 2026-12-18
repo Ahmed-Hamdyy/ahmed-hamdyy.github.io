@@ -1,7 +1,10 @@
-# Ahmed Hamdy
+# About Me
 
-Hi! I'm Ahmed, a passionate penetration tester dedicated to identifying and mitigating security risks in today's complex digital landscape. I thrive on tackling intricate security challenges, leveraging a mix of industry-standard tools and custom scripts to simulate real-world attack scenarios. I'm actively building my career in cybersecurity through practical experience, advanced certifications, and a commitment to continuous learning.
+I'm Ahmed, a Security Analyst with a background in offensive security and a growing focus on security operations, detection, investigation, and threat hunting.
 
-Through this blog, I share in-depth write-ups on Capture the Flag (CTF) challenges, penetration testing techniques, and key technical insights I've gained along the way. My goal is to provide others with practical knowledge, spark curiosity, and contribute to a shared journey of growth in cybersecurity.
+My cybersecurity journey started with hands-on work in web, network, and infrastructure security through penetration-testing labs and practical projects. Today, I work in security operations, where I investigate security events, analyze telemetry, work with SIEM and endpoint data, and contribute to improving detections.
 
-Let’s connect, explore, and strengthen our skills together!
+This site is where I document what I learn, build, investigate, and test across cybersecurity — from SOC and detection engineering to threat hunting, DFIR, offensive security, and security labs.
+
+I prefer learning by building and testing things, so you'll find practical experiments, technical write-ups, lab setups, investigations, and notes from topics I'm currently exploring.
+

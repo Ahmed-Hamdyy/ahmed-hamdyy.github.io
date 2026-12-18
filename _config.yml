@@ -16,10 +16,10 @@ timezone: Africa/Cairo
 
 title: Ahmed Hamdy # the main title
 
-tagline: Penetration Tester # it will display as the subtitle
+tagline: Security Analyst # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  A hub for cybersecurity write-ups, CTF solutions, and practical notes on penetration testing and technical challenges.
+    A practical cybersecurity knowledge base covering security operations, detection, threat hunting, DFIR, offensive security, and hands-on labs.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
